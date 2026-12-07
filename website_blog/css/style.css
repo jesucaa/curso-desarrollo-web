@@ -4,9 +4,10 @@
     --oscuro: #212121;
     --primario: #FFC107;
     --secundario: #0097A7;
-    --gris: #7DA4A7;
-    --grisClaro: #DFE9F3; */
+    */
 
+    --gris: #7DA4A7;
+    --grisClaro: #DFE9F3; 
     --blanco: #ffffff;
     --oscuro: #212121;
     --primario: #BBCDE5;
@@ -18,7 +19,7 @@
 }
 
 html {
-    font-size: 62.5%;
+    font-size: 62.5%; /* 1 rem = 10px */
     box-sizing: border-box; /* Hack para Box Model */
     /* scroll-snap-type: y mandatory; */
 }
@@ -42,15 +43,13 @@ html {
 }
 
 body {
-    font-size: 16px; /* 1 rem = 10px */
+    font-size: 16px; 
     font-family: 'Krub', sans-serif;
     background-image: linear-gradient(to top, var(--grisClaro) 0%, var(--blanco) 100%); /* colores gradiantes/con degradado */
 }
 
 .profile-photo {
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center center;
+    object-fit: cover;
     border-radius: 100%;
     border: 1px solid white;
     width: 100px;
@@ -258,10 +257,6 @@ h3 {
     align-items: center;
 }
 
-.proyecto a {
-    margin-bottom: 2rem;
-}
-
 .servicio p,
 .proyecto p {
     line-height: 2;
@@ -291,7 +286,7 @@ h3 {
 
 .proyecto a {
     text-decoration: none;
-
+    margin-bottom: 2rem;
 }
 
 /* Formulario: Contacto */
